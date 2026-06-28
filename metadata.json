@@ -1,0 +1,6 @@
+{
+  "name": "AI Coding Sandbox",
+  "description": "An interactive full-stack code sandbox and browser preview with inlined AI refactoring, code explanation, inline copilot edits, and dynamic terminal output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
